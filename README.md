@@ -39,16 +39,20 @@ This project analyzes pizza sales data using Microsoft Power BI. The dashboard p
 - Large pizza size contributes significantly to sales.
 - The dashboard identifies the best and worst-selling pizzas.
 
-### Project Files
+### Project Structure
 
-- Power BI dashboard 
-- Dashboard screenshots
-- Dataset
+Pizza-Sales-Analysis-PowerBI/
+│
+├── Dashboard/
+├── Dataset/
+├── Images/
+├── Documentation/
+└── README.md
 
 ### Conclusion
-
-This project helps understand pizza sales performance through interactive dashboards and visual reports. It supports better business decisions using data analysis.
+This project provides useful insights into pizza sales performance and helps businesses understand sales trends and make better business decisions.
 
 ### Author
 
 Sakshi Kalekar
+This project is created for educational and learning purposes.
