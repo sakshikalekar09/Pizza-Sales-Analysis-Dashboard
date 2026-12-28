@@ -41,12 +41,11 @@ This project analyzes pizza sales data using Microsoft Power BI. The dashboard p
 
 ### Project Structure
 
-Pizza-Sales-Analysis-PowerBI/
+Pizza-Sales-Analysis-PowerBI
 │
-├── Dashboard/
-├── Dataset/
-├── Images/
-├── Documentation/
+├── Dashboard
+├── Dataset
+├── Images
 └── README.md
 
 ### Conclusion
