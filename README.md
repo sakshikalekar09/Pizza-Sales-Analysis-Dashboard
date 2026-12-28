@@ -1,4 +1,4 @@
-Pizza Sales Analysis Dashboard | Power BI
+## Pizza Sales Analysis Dashboard | Power BI
 
 Project Overview
 
