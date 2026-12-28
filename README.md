@@ -1,19 +1,17 @@
 ## Pizza Sales Analysis Dashboard | Power BI
 
-Project Overview
-
 This project analyzes pizza sales data using Microsoft Power BI. The dashboard provides insights into sales performance, revenue, order trends, and best and worst-selling pizzas.
 
-Tools & Technologies
+### Tools & Technologies
 
 - Microsoft Power BI
 - Microsoft Excel
 - Data Visualization
 - Data Cleaning
 
-Dashboard Features
+### Dashboard Features
 
-1. Home Dashboard
+#### 1. Home Dashboard
 
 - Total Revenue
 - Total Orders
@@ -24,7 +22,7 @@ Dashboard Features
 - Revenue by Pizza Category
 - Revenue by Pizza Size
 
-2. Best & Worst Seller Analysis
+#### 2. Best & Worst Seller Analysis
 
 - Top 5 Pizzas by Revenue
 - Top 5 Pizzas by Quantity
@@ -33,7 +31,7 @@ Dashboard Features
 - Bottom 5 Pizzas by Quantity
 - Bottom 5 Pizzas by Orders
 
-Key Insights
+### Key Insights
 
 - Orders are highest on Friday and Saturday.
 - July and January have the highest order volumes.
@@ -41,17 +39,16 @@ Key Insights
 - Large pizza size contributes significantly to sales.
 - The dashboard identifies the best and worst-selling pizzas.
 
-Project Files
+### Project Files
 
 - Power BI dashboard 
-- PDF report
 - Dashboard screenshots
 - Dataset
 
-Conclusion
+### Conclusion
 
 This project helps understand pizza sales performance through interactive dashboards and visual reports. It supports better business decisions using data analysis.
 
-Author
+### Author
 
 Sakshi Kalekar
