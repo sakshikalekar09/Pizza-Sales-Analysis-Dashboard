@@ -1,57 +1,70 @@
-## Pizza Sales Analysis Dashboard | Power BI
+# Pizza Sales Analysis Dashboard | Power BI
 
-This project analyzes pizza sales data using Microsoft Power BI. The dashboard provides insights into sales performance, revenue, order trends, and best and worst-selling pizzas.
+📌 Project Overview
 
-### Tools & Technologies
+The Pizza Sales Analysis Dashboard is an interactive Power BI project designed to analyze pizza sales performance, revenue, customer orders, and purchasing trends.
 
-- Microsoft Power BI
-- Microsoft Excel
-- Data Visualization
-- Data Cleaning
+This dashboard provides insights into total revenue, total orders, pizza sales, average order value, busiest days and months, pizza categories, pizza sizes, and best and worst-selling pizzas. It helps understand sales performance and customer ordering patterns through interactive data visualization.
 
-### Dashboard Features
+🛠️ Tools & Technologies
 
-#### 1. Home Dashboard
+The dashboard was developed using the following tools and technologies:
 
-- Total Revenue
-- Total Orders
-- Total Pizzas Sold
-- Average Order Value
-- Average Pizza Per Order
-- Total Orders by Day and Month
-- Revenue by Pizza Category
-- Revenue by Pizza Size
+- 📊 Power BI Desktop – Used to create interactive dashboards and visualizations.
+- 📂 Power Query – Used for data cleaning and transformation.
+- 🧠 DAX (Data Analysis Expressions) – Used to create calculated measures and KPIs.
+- 📈 Data Visualization – Used to present pizza sales performance through charts and graphs.
+- 📁 File Format – Power BI (.pbix) and dashboard screenshot (.png).
 
-#### 2. Best & Worst Seller Analysis
+📂 Data Source
 
-- Top 5 Pizzas by Revenue
-- Top 5 Pizzas by Quantity
-- Top 5 Pizzas by Orders
-- Bottom 5 Pizzas by Revenue
-- Bottom 5 Pizzas by Quantity
-- Bottom 5 Pizzas by Orders
+The project uses pizza sales data containing order details, pizza names, pizza categories, pizza sizes, quantities sold, order dates, revenue, and customer ordering information.
 
-### Key Insights
+The dataset helps analyze sales performance, identify popular pizza products, and understand customer purchasing trends.
 
-- Orders are highest on Friday and Saturday.
-- July and January have the highest order volumes.
-- Classic pizza category contributes the maximum revenue.
-- Large pizza size contributes significantly to sales.
-- The dashboard identifies the best and worst-selling pizzas.
+📊 Features & Highlights
 
-### Project Structure
+1. Business Problem
 
-Pizza-Sales-Analysis-PowerBI
-│
-├── Dashboard
-├── Dataset
-├── Images
-└── README.md
+Pizza businesses manage large amounts of sales and order information. Analyzing this data manually can make it difficult to identify popular pizza products, understand customer ordering patterns, and monitor overall sales performance.
 
-### Conclusion
-This project provides useful insights into pizza sales performance and helps businesses understand sales trends and make better business decisions.
+2. Goal of the Dashboard
 
-### Author
+To develop an interactive dashboard that:
 
-Sakshi Kalekar
-This project is created for educational and learning purposes.
+- Analyzes total revenue and overall sales performance.
+- Monitors total orders and pizzas sold.
+- Identifies the busiest days and months.
+- Analyzes sales performance by pizza category and size.
+- Identifies the best and worst-selling pizzas.
+- Supports better business and sales decision-making.
+
+3. Walkthrough of Key Visuals
+
+- Key Performance Indicators (KPIs): Displays Total Revenue (817.86K), Total Orders (21K), Total Pizzas Sold (50K), Average Order Value (38.31), and Average Pizzas Per Order (2.32).
+- Pizza Category Filter: Allows users to filter sales information based on pizza categories.
+- Date Range Filter: Helps analyze pizza sales within a selected date range.
+- Total Orders by Days (Bar Chart): Displays daily order trends and identifies the busiest days of the week.
+- Total Orders by Month (Line Chart): Shows monthly order trends and identifies months with higher and lower sales.
+- Revenue % by Pizza Category (Donut Chart): Displays revenue contribution from Classic, Supreme, Chicken, and Veggie pizza categories.
+- Revenue % by Pizza Size (Donut Chart): Shows revenue distribution across Large, Medium, Regular, X-Large, and XXL pizza sizes.
+- Total Pizza Sold by Category (Bar Chart): Compares the quantity of pizzas sold across different pizza categories.
+- Top 5 Pizzas by Revenue: Identifies the pizzas generating the highest revenue.
+- Top 5 Pizzas by Quantity: Displays the five most-sold pizzas based on quantity.
+- Top 5 Pizzas by Orders: Identifies pizzas receiving the highest number of orders.
+- Bottom 5 Pizzas by Revenue: Identifies pizzas generating the lowest revenue.
+- Bottom 5 Pizzas by Quantity: Displays pizzas with the lowest sales quantity.
+- Bottom 5 Pizzas by Orders: Identifies pizzas receiving the fewest orders.
+
+4. Business Impact & Insights
+
+- Sales Performance: Helps monitor overall revenue, orders, and pizza sales.
+- Customer Behavior: Helps understand customer ordering patterns and preferences.
+- Product Analysis: Identifies the best and worst-selling pizza products.
+- Revenue Analysis: Provides insights into revenue contribution by pizza category and size.
+- Sales Trend Analysis: Helps identify the busiest days and months.
+- Business Decision-Making: Supports better sales planning, product selection, and business growth.
+
+📸 Dashboard Preview
+
+The dashboard provides an interactive view of pizza sales performance, revenue trends, customer orders, pizza categories, sizes, and best and worst-selling products.
