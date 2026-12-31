@@ -1,28 +1,28 @@
 # Pizza Sales Analysis Dashboard | Power BI
 
-📌 Project Overview
+## Project Overview
 
 The Pizza Sales Analysis Dashboard is an interactive Power BI project designed to analyze pizza sales performance, revenue, customer orders, and purchasing trends.
 
 This dashboard provides insights into total revenue, total orders, pizza sales, average order value, busiest days and months, pizza categories, pizza sizes, and best and worst-selling pizzas. It helps understand sales performance and customer ordering patterns through interactive data visualization.
 
-🛠️ Tools & Technologies
+## Tools & Technologies
 
 The dashboard was developed using the following tools and technologies:
 
-- 📊 Power BI Desktop – Used to create interactive dashboards and visualizations.
-- 📂 Power Query – Used for data cleaning and transformation.
-- 🧠 DAX (Data Analysis Expressions) – Used to create calculated measures and KPIs.
-- 📈 Data Visualization – Used to present pizza sales performance through charts and graphs.
-- 📁 File Format – Power BI (.pbix) and dashboard screenshot (.png).
+-  Power BI Desktop – Used to create interactive dashboards and visualizations.
+-  Power Query – Used for data cleaning and transformation.
+-  DAX (Data Analysis Expressions) – Used to create calculated measures and KPIs.
+-  Data Visualization – Used to present pizza sales performance through charts and graphs.
+-  File Format – Power BI (.pbix) and dashboard screenshot (.png).
 
-📂 Data Source
+## Data Source
 
 The project uses pizza sales data containing order details, pizza names, pizza categories, pizza sizes, quantities sold, order dates, revenue, and customer ordering information.
 
 The dataset helps analyze sales performance, identify popular pizza products, and understand customer purchasing trends.
 
-📊 Features & Highlights
+## Features & Highlights
 
 1. Business Problem
 
@@ -65,6 +65,7 @@ To develop an interactive dashboard that:
 - Sales Trend Analysis: Helps identify the busiest days and months.
 - Business Decision-Making: Supports better sales planning, product selection, and business growth.
 
-📸 Dashboard Preview
+## Dashboard Preview
 
 The dashboard provides an interactive view of pizza sales performance, revenue trends, customer orders, pizza categories, sizes, and best and worst-selling products.
+
