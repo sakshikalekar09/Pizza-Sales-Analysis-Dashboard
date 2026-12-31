@@ -69,5 +69,5 @@ To develop an interactive dashboard that:
 
 The dashboard provides an interactive view of pizza sales performance, revenue trends, customer orders, pizza categories, sizes, and best and worst-selling products.
 
-![Dashboard Screenshot](Best_Worst Seller.jpeg)
+![Dashboard Screenshot](Best Worst Seller.jpeg)
 ![Dashboard Screenshot](citycare-dashboard-preview.png)
