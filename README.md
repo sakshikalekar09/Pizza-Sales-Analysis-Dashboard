@@ -1,4 +1,4 @@
-# Pizza Sales Analysis Dashboard 
+# Pizza Sales Analysis Dashboard | SQL, Excel, Power BI 
 ## Project Overview
 
 The Pizza Sales Analysis Dashboard is an interactive Power BI project designed to analyze pizza sales performance, revenue, customer orders, and purchasing trends.
