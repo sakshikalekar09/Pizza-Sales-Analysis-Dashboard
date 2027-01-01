@@ -1,4 +1,4 @@
-# Pizza Sales Analysis Dashboard | Power BI
+# Pizza Sales Analysis Dashboard 
 
 ## Project Overview
 
@@ -10,11 +10,13 @@ This dashboard provides insights into total revenue, total orders, pizza sales, 
 
 The dashboard was developed using the following tools and technologies:
 
--  Power BI Desktop – Used to create interactive dashboards and visualizations.
--  Power Query – Used for data cleaning and transformation.
--  DAX (Data Analysis Expressions) – Used to create calculated measures and KPIs.
--  Data Visualization – Used to present pizza sales performance through charts and graphs.
--  File Format – Power BI (.pbix) and dashboard screenshot (.png).
+- Power BI Desktop – Used to create interactive dashboards and visualizations.
+- Microsoft Excel – Used for data handling and preparation.
+- SQL – Used to query, retrieve, and analyze pizza sales data.
+- Power Query – Used for data cleaning and transformation.
+- DAX (Data Analysis Expressions) – Used to create calculated measures and KPIs.
+- Data Visualization – Used to present pizza sales performance through charts and graphs.
+- File Format – Power BI (.pbix) and dashboard screenshot (.png).
 
 ## Data Source
 
